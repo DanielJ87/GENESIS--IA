@@ -1,0 +1,2 @@
+# GENESIS--IA
+Inteligencia artificial 
